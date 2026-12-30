@@ -1,0 +1,57 @@
+:root {
+    --bs-body-bg: #F7F5F0;
+    --bs-body-color: #000000;
+    --bs-secondary-color: #57534E;
+    --bs-border-color: #E5E0D8;
+
+    --bs-body-font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --bs-border-radius: 0.25rem;
+    --bs-border-radius-sm: 0.25rem;
+    --bs-border-radius-lg: 0.75rem;
+
+    --bs-success-rgb: 47, 176, 37;
+}
+
+.navbar,
+.card,
+.form-control,
+.form-select,
+.site-footer {
+    background-color: #FFFFFF;
+}
+
+.logo,
+h1,
+h2,
+h3,
+.display-5 {
+    font-family: 'Lora', Georgia, serif;
+}
+
+.btn-primary {
+    --bs-btn-bg: #4DE342;
+    --bs-btn-border-color: #4DE342;
+    --bs-btn-color: #000000;
+    --bs-btn-hover-bg: #3BC930;
+    --bs-btn-hover-border-color: #3BC930;
+    --bs-btn-hover-color: #000000;
+    --bs-btn-active-bg: #2FB025;
+    --bs-btn-active-border-color: #2FB025;
+    --bs-btn-active-color: #000000;
+}
+
+.book-card-img {
+    height: 190px;
+    object-fit: contain;
+    background-color: #F7F5F0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
